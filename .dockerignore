@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+build
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+.github
+*.md
+pnpm-lock.yaml
+.npm
+.pnpm-store
+.env*
+!.env.example
